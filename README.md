@@ -11,7 +11,7 @@ You can click the Preview link to take a look at your changes.
 
 ###
 
-<p data-importer="text" align="left">Fourth-Year Computer Science and Math Student | Rutgers University | Looking for Experience in Software Engineering, Full-Stack Web Application Development, and Information Technology</p>
+<p data-importer="text" align="left">Fourth-Year Computer Science and Mathematics Student at Rutgers University | Looking for Experience in Software Engineering, Full-Stack Web Application Development, and Information Technology</p>
 
 ###
 
